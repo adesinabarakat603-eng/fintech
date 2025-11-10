@@ -1,0 +1,75 @@
+.btn1{
+  border-radius: 40px;
+  background-color: transparent;
+  color: black; 
+  width: 100px;
+  padding: 10px;
+}
+.btn2{
+    border-radius: 40px;
+  width: 100px;
+  padding: 10px;
+  color: white;  background-color: blueviolet;
+
+}
+.btn3{
+    border-radius: 50px;
+    width: 150px;
+    padding: 7px;
+    color: white;
+    background-color: blueviolet;
+}
+.btn4{
+   border-radius:50px ;
+   width: 150px;
+   background-color: transparent;
+   padding: 7px;
+   margin: 7px;
+}
+.navbar{
+  position: sticky !important;
+  top: 0px !important;
+}
+.button{
+  background-color: blueviolet;
+  border-radius: 30px;
+  padding: 7px;
+}
+.top{
+  align-items: center;
+  justify-content: center;
+}
+.css{
+  background-color: blue;
+  border-radius: 30px;
+  padding: 4px
+}
+.Emp{
+  background-color: rgb(45, 45, 211);
+  text-align: center;
+  color: white;
+  width: 1500px;
+  height: 400px;
+  margin: 50px;
+  padding: 50px;
+}
+.end{
+  text-align: center;
+  justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
